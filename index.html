@@ -4772,7 +4772,7 @@ function sendFcmPushToRoles_(roles, title, body, targetUrl) {
 
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./Sw.js').catch(() => {});
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
       });
     }
   </script>
